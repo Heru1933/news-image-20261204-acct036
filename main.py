@@ -6,7 +6,8 @@ Copies the pre-rendered newspaper front page ``entry.png`` (1024x1024,
 exits 0. Stdlib only; nothing is written inside this repo.
 
 Output directory: $MAKEFUN_OUTPUT_DIR when set, otherwise a fresh
-temporary directory outside the repo.
+temporary directory outside the repo. The copy is verified by byte
+size and sha256 before the program reports success.
 """
 
 import hashlib
